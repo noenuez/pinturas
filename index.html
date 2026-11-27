@@ -4,371 +4,499 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Onis Maldonado Painting | Professional House Painting</title>
-<meta name="description" content="Professional interior and exterior house painting. Free estimates, clean finishes and guaranteed work.">
+<meta name="description" content="Professional interior and exterior house painting by Onis Maldonado. Free estimates, clean finishes, guaranteed work.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --sage:#7d9a6f;
-    --sage-dark:#4f6a45;
-    --sage-light:#e8efe3;
-    --ink:#1f2620;
-    --muted:#5c665d;
-    --cream:#faf8f3;
-    --navy:#1f2a44;
-    --accent:#e9b44c;
-    --radius:18px;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
-  h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15;letter-spacing:-.01em}
-  a{color:inherit;text-decoration:none}
-  img{max-width:100%;display:block}
-  .container{width:min(1180px,92%);margin-inline:auto}
+:root{
+  --bg:#0c0f0d; --bg2:#141915; --card:#181e1a; --line:rgba(255,255,255,.08);
+  --text:#eef2ec; --muted:#9aa59c; --lime:#c8f169; --sage:#8fb07e; --paper:#f4f5f0;
+  --r:24px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,.display{font-family:'Space Grotesk',sans-serif;letter-spacing:-.03em;line-height:1.02}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{width:min(1240px,92%);margin-inline:auto}
 
-  /* NAV */
-  header{position:fixed;inset:0 0 auto;z-index:50;transition:.3s}
-  header.scrolled{background:rgba(250,248,243,.92);backdrop-filter:blur(10px);box-shadow:0 2px 20px rgba(0,0,0,.06)}
-  nav{display:flex;align-items:center;justify-content:space-between;height:76px}
-  .logo{margin-right:40px;display:flex;align-items:center;gap:10px;font-family:'Fraunces',serif;font-weight:700;font-size:1.35rem}
-  .logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--sage),var(--sage-dark));position:relative}
-  .logo-mark::after{content:"";position:absolute;left:8px;right:8px;bottom:7px;height:6px;border-radius:3px;background:var(--accent)}
-  .nav-links{display:flex;gap:32px;font-weight:500;font-size:.95rem}
-  .nav-links a{opacity:.8;transition:.2s}
-  .nav-links a:hover{opacity:1;color:var(--sage-dark)}
-  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:600;font-size:.95rem;transition:.25s;cursor:pointer;border:none;font-family:inherit}
-  .btn-primary{background:var(--sage-dark);color:#fff}
-  .btn-primary:hover{background:var(--ink);transform:translateY(-2px)}
-  .btn-ghost{border:1.5px solid var(--ink);color:var(--ink)}
-  .btn-ghost:hover{background:var(--ink);color:#fff}
-  .lang{font-weight:600;font-size:.85rem;border:1.5px solid #d5dad1;border-radius:999px;padding:6px 12px;margin-left:auto;margin-right:14px}
-  .lang:hover{border-color:var(--sage-dark);color:var(--sage-dark)}
-  .menu-toggle{display:none;background:none;border:none;font-size:1.6rem;cursor:pointer}
+/* NAV */
+.nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:50;width:min(1240px,92%);display:flex;align-items:center;justify-content:space-between;padding:10px 10px 10px 22px;border-radius:999px;background:rgba(20,25,21,.6);backdrop-filter:blur(16px) saturate(140%);border:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.1rem;letter-spacing:-.02em}
+.logo i{width:26px;height:26px;border-radius:8px;background:conic-gradient(from 200deg,var(--lime),var(--sage),#5f7d54,var(--lime));display:block}
+.links{display:flex;gap:6px}
+.links a{padding:9px 16px;border-radius:999px;font-size:.9rem;color:var(--muted);transition:.2s}
+.links a:hover{color:var(--text);background:rgba(255,255,255,.06)}
+.right{display:flex;gap:8px;align-items:center}
+.lang{font-size:.8rem;font-weight:600;padding:9px 14px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.lang:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:.95rem;border:none;cursor:pointer;font-family:inherit;transition:.25s}
+.btn-lime{background:var(--lime);color:#0c0f0d}
+.btn-lime:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(200,241,105,.35)}
+.btn-line{border:1px solid rgba(255,255,255,.18);color:var(--text)}
+.btn-line:hover{background:#fff;color:#0c0f0d}
+.btn .arr{width:26px;height:26px;border-radius:50%;background:#0c0f0d;color:var(--lime);display:grid;place-items:center;font-size:.85rem;margin-right:-10px}
+.burger{display:none;background:none;border:0;color:var(--text);font-size:1.4rem;padding:6px 12px;cursor:pointer}
 
-  /* HERO */
-  .hero{padding:140px 0 90px;position:relative;overflow:hidden}
-  .hero::before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;background:var(--sage-light);top:-160px;right:-180px;z-index:-1}
-  .hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center}
-  .tag{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #e3e6df;padding:7px 14px;border-radius:999px;font-size:.85rem;font-weight:500;color:var(--sage-dark);margin-bottom:22px}
-  .tag span{width:8px;height:8px;border-radius:50%;background:var(--sage)}
-  .hero h1{font-size:clamp(2.6rem,5.5vw,4.4rem);margin-bottom:22px}
-  .hero h1 em{font-style:italic;color:var(--sage-dark);position:relative}
-  .hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:12px;background:var(--accent);opacity:.35;z-index:-1;border-radius:4px}
-  .hero p.lead{font-size:1.15rem;color:var(--muted);max-width:520px;margin-bottom:34px}
-  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
-  .hero-stats{display:flex;gap:40px;margin-top:48px}
-  .hero-stats strong{display:block;font-family:'Fraunces',serif;font-size:2rem}
-  .hero-stats small{color:var(--muted);font-size:.88rem}
-  .hero-img{position:relative}
-  .hero-img img{border-radius:28px;aspect-ratio:4/5;object-fit:cover;object-position:45% center;box-shadow:0 30px 60px rgba(31,38,32,.18)}
-  .float-card{position:absolute;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 14px 34px rgba(0,0,0,.12);display:flex;align-items:center;gap:12px;font-size:.9rem}
-  .float-card .ico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem}
-  .fc-1{left:-34px;bottom:60px}
-  .fc-1 .ico{background:var(--sage-light)}
-  .fc-2{right:-20px;top:40px}
-  .fc-2 .ico{background:#fdf1d8}
-  .float-card b{display:block}
+/* HERO */
+.hero{padding:150px 0 70px;position:relative}
+.glow{position:absolute;width:700px;height:700px;border-radius:50%;filter:blur(120px);opacity:.25;z-index:-1}
+.g1{background:var(--sage);top:-200px;left:-200px}
+.g2{background:var(--lime);top:120px;right:-300px;opacity:.12}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:stretch}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.03);font-size:.85rem;color:var(--muted);margin-bottom:28px}
+.pill b{background:var(--lime);color:#0c0f0d;padding:3px 10px;border-radius:999px;font-size:.75rem}
+.hero h1{font-size:clamp(3rem,7.2vw,6.4rem);font-weight:700;margin-bottom:26px}
+.hero h1 .grad{padding-bottom:.08em;background:linear-gradient(95deg,var(--lime),var(--sage) 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:520px;margin-bottom:36px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero-left{display:flex;flex-direction:column;justify-content:center}
+.hero-card{position:relative;border-radius:32px;overflow:hidden;min-height:560px;border:1px solid var(--line)}
+.hero-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:42% center}
+.hero-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(12,15,13,.85))}
+.hc-bottom{position:absolute;left:18px;right:18px;bottom:18px;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.glass{background:rgba(20,25,21,.55);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:14px 18px}
+.glass small{color:var(--muted);display:block;font-size:.78rem}
+.glass strong{font-family:'Space Grotesk',sans-serif;font-size:1.05rem}
+.rating{position:absolute;top:18px;right:18px;z-index:2;display:flex;align-items:center;gap:8px}
+.rating .st{color:var(--lime);letter-spacing:1px}
 
-  /* SECTIONS */
-  section{padding:100px 0}
-  .section-head{text-align:center;max-width:640px;margin:0 auto 60px}
-  .eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;font-weight:600;color:var(--sage-dark);margin-bottom:12px;display:block}
-  .section-head h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:14px}
-  .section-head p{color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px}
+.stat strong{font-family:'Space Grotesk',sans-serif;font-size:2.4rem;display:block;letter-spacing:-.04em;line-height:1}
+.stat strong span{color:var(--lime)}
+.stat small{color:var(--muted);font-size:.88rem}
 
-  /* SERVICES */
-  .services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
-  .service{background:#fff;border-radius:var(--radius);padding:34px 28px;border:1px solid #ecede8;transition:.3s}
-  .service:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(31,38,32,.08);border-color:transparent}
-  .service .ico{width:56px;height:56px;border-radius:16px;background:var(--sage-light);display:grid;place-items:center;font-size:1.6rem;margin-bottom:22px}
-  .service h3{font-size:1.35rem;margin-bottom:10px}
-  .service p{color:var(--muted);font-size:.95rem}
+/* MARQUEE */
+.marquee{border-block:1px solid var(--line);padding:22px 0;overflow:hidden;margin-top:60px}
+.track{display:flex;gap:48px;width:max-content;animation:scroll 32s linear infinite}
+.track span{font-family:'Space Grotesk',sans-serif;font-size:1.6rem;font-weight:600;color:var(--muted);white-space:nowrap;display:flex;align-items:center;gap:48px}
+.track span::after{content:"✦";color:var(--lime);font-size:1rem}
+@keyframes scroll{to{transform:translateX(-50%)}}
 
-  /* BEFORE / AFTER */
-  .transform{background:var(--ink);color:#fff;border-radius:36px;margin:0 2%;}
-  .transform .section-head p{color:#b9c2b7}
-  .transform .eyebrow{color:var(--accent)}
-  .ba-wrap{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35)}
-  .ba-wrap img{width:100%}
-  .ba-label{position:absolute;top:20px;padding:8px 16px;border-radius:999px;font-weight:600;font-size:.85rem;backdrop-filter:blur(8px)}
-  .ba-label.before{left:20px;background:rgba(0,0,0,.5)}
-  .ba-label.after{right:20px;background:rgba(79,106,69,.85)}
-  .ba-points{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
-  .ba-points div{border-top:1px solid #3a463b;padding-top:18px}
-  .ba-points b{display:block;font-family:'Fraunces',serif;font-size:1.2rem;margin-bottom:6px}
-  .ba-points p{color:#b9c2b7;font-size:.93rem}
+/* SECTION */
+section{padding:110px 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:50px;flex-wrap:wrap}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--lime);margin-bottom:16px}
+.eyebrow::before{content:"";width:18px;height:2px;background:var(--lime)}
+.head h2{font-size:clamp(2.3rem,5vw,4rem);max-width:700px}
+.head p{color:var(--muted);max-width:380px}
 
-  /* PROCESS */
-  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:s}
-  .step{position:relative;padding-top:20px}
-  .step::before{counter-increment:s;content:"0" counter(s);font-family:'Fraunces',serif;font-size:3.2rem;color:var(--sage);opacity:.35;display:block;line-height:1;margin-bottom:12px}
-  .step h3{font-size:1.2rem;margin-bottom:8px}
-  .step p{color:var(--muted);font-size:.94rem}
+/* BENTO */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:16px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;transition:.35s}
+.tile:hover{border-color:rgba(200,241,105,.35);transform:translateY(-4px)}
+.tile .num{font-family:'Space Grotesk',sans-serif;font-size:.85rem;color:var(--muted)}
+.tile h3{font-size:1.6rem;margin-bottom:8px}
+.tile p{color:var(--muted);font-size:.95rem}
+.t-big{grid-column:span 2;grid-row:span 2;background:linear-gradient(160deg,#1d261f,#121713)}
+.t-big h3{font-size:2.4rem}
+.t-wide{grid-column:span 2}
+.t-lime{background:var(--lime);color:#0c0f0d;border:none}
+.t-lime p,.t-lime .num{color:#2b3a20}
+.t-img{padding:0}
+.t-img img{width:100%;height:100%;object-fit:cover;object-position:right center}
+.blob{position:absolute;right:-60px;bottom:-60px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,var(--sage),transparent 70%);opacity:.35}
+.ico{width:48px;height:48px;border-radius:14px;background:rgba(200,241,105,.12);color:var(--lime);display:grid;place-items:center;font-size:1.3rem}
+.t-lime .ico{background:#0c0f0d}
 
-  /* COLORS */
-  .palette{display:flex;border-radius:var(--radius);overflow:hidden;height:150px;box-shadow:0 18px 40px rgba(0,0,0,.08)}
-  .swatch{flex:1;display:flex;align-items:flex-end;padding:14px;font-size:.8rem;font-weight:600;transition:flex .4s;cursor:default}
-  .swatch:hover{flex:2.2}
-  .swatch span{background:rgba(255,255,255,.85);padding:4px 10px;border-radius:999px}
+/* BEFORE AFTER */
+.ba{position:relative;border-radius:32px;overflow:hidden;border:1px solid var(--line)}
+.ba img{width:100%}
+.tag{position:absolute;top:22px;padding:8px 16px;border-radius:999px;font-weight:600;font-size:.82rem;backdrop-filter:blur(10px)}
+.tag.l{left:22px;background:rgba(0,0,0,.5)}
+.tag.r{right:22px;background:var(--lime);color:#0c0f0d}
+.ba-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.ba-row div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.ba-row b{font-family:'Space Grotesk',sans-serif;font-size:1.25rem;display:block;margin-bottom:6px}
+.ba-row p{color:var(--muted);font-size:.93rem}
 
-  /* TESTIMONIALS */
-  .testis{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .testi{background:#fff;border-radius:var(--radius);padding:30px;border:1px solid #ecede8}
-  .stars{color:var(--accent);letter-spacing:2px;margin-bottom:14px}
-  .testi p{font-size:1rem;margin-bottom:20px}
-  .who{display:flex;align-items:center;gap:12px;font-size:.9rem}
-  .avatar{width:42px;height:42px;border-radius:50%;background:var(--sage-light);display:grid;place-items:center;font-weight:600;color:var(--sage-dark)}
-  .who small{color:var(--muted);display:block}
+/* PROCESS */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{border-top:1px solid var(--line);padding-top:26px;position:relative}
+.step::before{content:"";position:absolute;top:-1px;left:0;width:40px;height:2px;background:var(--lime)}
+.step .n{font-family:'Space Grotesk',sans-serif;font-size:3.4rem;font-weight:700;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.25);line-height:1;margin-bottom:22px}
+.step h3{font-size:1.35rem;margin-bottom:8px}
+.step p{color:var(--muted);font-size:.94rem}
 
-  /* CONTACT */
-  .contact-box{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#fff;border-radius:32px;overflow:hidden;box-shadow:0 30px 60px rgba(31,38,32,.08)}
-  .contact-info{background:linear-gradient(150deg,var(--sage),var(--sage-dark));color:#fff;padding:56px 48px}
-  .contact-info h2{font-size:2.4rem;margin-bottom:16px}
-  .contact-info p{opacity:.9;margin-bottom:32px}
-  .contact-info ul{list-style:none;display:grid;gap:16px}
-  .contact-info li{display:flex;gap:12px;align-items:center}
-  .contact-info li span{width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.15);display:grid;place-items:center}
-  form{padding:56px 48px;display:grid;gap:16px}
-  .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-  label{font-size:.85rem;font-weight:500;display:block;margin-bottom:6px}
-  input,select,textarea{width:100%;padding:13px 16px;border:1.5px solid #e1e4dd;border-radius:12px;font:inherit;background:var(--cream);transition:.2s}
-  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sage);background:#fff}
-  textarea{resize:vertical;min-height:110px}
-  .form-msg{font-size:.9rem;color:var(--sage-dark);font-weight:500;display:none}
+/* COLORS */
+.colors{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.chip{border-radius:20px;aspect-ratio:3/4;padding:14px;display:flex;flex-direction:column;justify-content:flex-end;color:#0c0f0d;font-size:.82rem;font-weight:600;transition:.35s}
+.chip:hover{transform:translateY(-8px) rotate(-1.5deg)}
+.chip small{opacity:.6;font-weight:500}
 
-  footer{padding:40px 0;color:var(--muted);font-size:.9rem}
-  footer .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+/* REVIEWS */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px;display:flex;flex-direction:column;justify-content:space-between;gap:26px}
+.rev .st{color:var(--lime);letter-spacing:2px}
+.rev p{font-size:1.05rem}
+.who{display:flex;gap:12px;align-items:center;font-size:.9rem}
+.av{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--sage),var(--lime));display:grid;place-items:center;font-weight:700;color:#0c0f0d}
+.who small{display:block;color:var(--muted)}
 
-  .wa{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 28px rgba(37,211,102,.45);z-index:60;transition:.25s}
-  .wa:hover{transform:scale(1.08)}
+/* CONTACT */
+.contact{background:var(--paper);color:#0c0f0d;border-radius:40px;padding:70px;display:grid;grid-template-columns:1fr 1fr;gap:60px;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;width:500px;height:500px;border-radius:50%;background:var(--lime);filter:blur(100px);opacity:.45;left:-200px;bottom:-250px}
+.contact > *{position:relative}
+.contact h2{font-size:clamp(2.4rem,5vw,4.2rem);margin-bottom:20px}
+.contact .eyebrow{color:#4f6a45}.contact .eyebrow::before{background:#4f6a45}
+.contact p.sub{color:#4b544c;margin-bottom:34px;font-size:1.05rem}
+.info{list-style:none;display:grid;gap:12px}
+.info li{display:flex;align-items:center;gap:14px;font-weight:500}
+.info li span{width:42px;height:42px;border-radius:12px;background:#0c0f0d;color:var(--lime);display:grid;place-items:center;font-size:1rem}
+.info a{border-bottom:2px solid var(--lime)}
+form{background:#fff;border-radius:28px;padding:34px;display:grid;gap:14px;box-shadow:0 30px 60px rgba(0,0,0,.08)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{font-size:.8rem;font-weight:600;display:block;margin-bottom:6px;color:#4b544c}
+input,select,textarea{width:100%;padding:14px 16px;border:1px solid #e2e5de;border-radius:14px;font:inherit;background:#f7f8f4;color:#0c0f0d;transition:.2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#0c0f0d;background:#fff}
+textarea{min-height:110px;resize:vertical}
+form .btn{background:#0c0f0d;color:#fff;justify-content:center;padding:16px}
+form .btn:hover{background:#25d366}
+.msg{display:none;font-size:.9rem;font-weight:500;color:#2f7a3a}
 
-  .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
-  .reveal.visible{opacity:1;transform:none}
+footer{padding:50px 0 40px;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.big-name{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(2.4rem,11vw,10rem);white-space:nowrap;letter-spacing:-.05em;line-height:.85;text-align:center;background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,0));-webkit-background-clip:text;background-clip:text;color:transparent;margin-top:70px;user-select:none}
 
-  @media (max-width:900px){
-    .nav-links,.nav-cta{display:none}
-    .lang{font-weight:600;font-size:.85rem;border:1.5px solid #d5dad1;border-radius:999px;padding:6px 12px;margin-left:auto;margin-right:14px}
-  .lang:hover{border-color:var(--sage-dark);color:var(--sage-dark)}
-  .menu-toggle{display:block}
-    .nav-links.open{display:flex;flex-direction:column;position:absolute;top:76px;left:0;right:0;background:var(--cream);padding:24px 4%;gap:18px;box-shadow:0 10px 20px rgba(0,0,0,.06)}
-    .hero-grid,.contact-box{grid-template-columns:1fr}
-    .hero-img{order:-1}
-    .fc-1{left:10px}.fc-2{right:10px}
-    .steps{grid-template-columns:1fr 1fr}
-    .testis,.ba-points{grid-template-columns:1fr}
-    .hero-stats{gap:24px}
-    section{padding:70px 0}
-    .contact-info,form{padding:40px 28px}
-    .row{grid-template-columns:1fr}
-  }
+.wa{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;z-index:60;box-shadow:0 12px 30px rgba(37,211,102,.4);transition:.25s}
+.wa:hover{transform:scale(1.08)}
+
+.progress{position:fixed;top:0;left:0;height:3px;background:var(--lime);width:0;z-index:100}
+.tile::before,.rev::before,.stat::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(400px circle at var(--mx,50%) var(--my,50%),rgba(200,241,105,.12),transparent 40%);opacity:0;transition:opacity .3s;pointer-events:none}
+.tile:hover::before,.rev:hover::before,.stat:hover::before{opacity:1}
+.rev,.stat{position:relative;overflow:hidden}
+.hero-card{transform-style:preserve-3d;transition:transform .2s ease-out;will-change:transform}
+.hero h1 .word{display:inline-block;opacity:0;transform:translateY(40px) rotate(3deg);animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes up{to{opacity:1;transform:none}}
+.ba img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.ba:hover img{transform:scale(1.04)}
+.marquee:hover .track{animation-play-state:paused}
+
+/* visualizer */
+.viz{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}
+.room{background:var(--card);border:1px solid var(--line);border-radius:32px;overflow:hidden;position:relative}
+.room svg{width:100%;height:100%;display:block}
+.room .wall{transition:fill .7s ease}
+.room-label{position:absolute;left:20px;bottom:20px}
+.picker{background:var(--card);border:1px solid var(--line);border-radius:32px;padding:30px;display:flex;flex-direction:column;gap:22px}
+.picker h3{font-size:1.6rem}
+.picker p{color:var(--muted);font-size:.95rem}
+.sw{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.sw button{aspect-ratio:1;border-radius:16px;border:2px solid transparent;cursor:pointer;transition:.25s;position:relative}
+.sw button:hover{transform:scale(1.07)}
+.sw button.on{border-color:var(--lime);box-shadow:0 0 0 4px rgba(200,241,105,.2)}
+.sw button.on::after{content:"✓";position:absolute;inset:0;display:grid;place-items:center;color:#0c0f0d;font-weight:700}
+.custom{display:flex;align-items:center;gap:12px;font-size:.9rem;color:var(--muted)}
+.custom input{width:46px;height:46px;border:none;border-radius:12px;padding:0;background:none;cursor:pointer}
+.cur{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.cur strong{font-family:'Space Grotesk',sans-serif;font-size:1.15rem}
+.cur small{color:var(--muted);display:block;font-size:.8rem}
+.cur .dot{width:38px;height:38px;border-radius:50%;border:2px solid rgba(255,255,255,.2);transition:background .5s}
+
+/* builder chips */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{padding:10px 16px;border-radius:999px;border:1px solid #e2e5de;background:#f7f8f4;font:inherit;font-size:.88rem;cursor:pointer;transition:.2s;color:#0c0f0d}
+.chips button:hover{border-color:#0c0f0d}
+.chips button.on{background:#0c0f0d;color:var(--lime);border-color:#0c0f0d}
+.range-top{display:flex;justify-content:space-between;align-items:baseline}
+.range-top output{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.4rem}
+input[type=range]{-webkit-appearance:none;appearance:none;padding:0;height:8px;border-radius:999px;background:linear-gradient(90deg,#0c0f0d var(--p,30%),#e2e5de var(--p,30%));border:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:var(--lime);border:4px solid #0c0f0d;cursor:grab}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--lime);border:4px solid #0c0f0d;cursor:grab}
+@media(max-width:980px){.viz{grid-template-columns:1fr}.room{aspect-ratio:4/3}}
+
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:980px){
+  .links{display:none}
+  .burger{display:block}
+  .nav .btn-lime{display:none}
+  .links.open{display:flex;flex-direction:column;position:absolute;top:64px;left:0;right:0;background:rgba(20,25,21,.95);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:24px;padding:14px}
+  .hero-grid,.contact{grid-template-columns:1fr}
+  .hero-card{min-height:440px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:220px}
+  .steps{grid-template-columns:1fr 1fr;gap:30px}
+  .colors{grid-template-columns:repeat(3,1fr)}
+  .reviews,.ba-row{grid-template-columns:1fr}
+  .contact{padding:40px 24px;border-radius:28px}
+  section{padding:80px 0}
+}
+@media(max-width:600px){
+  .bento{grid-template-columns:1fr}
+  .t-big,.t-wide{grid-column:span 1}
+  .t-big{grid-row:span 1}
+  .stats{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .stat{padding:16px}
+  .stat strong{font-size:1.7rem}
+  .row{grid-template-columns:1fr}
+  .hc-bottom{flex-direction:column;align-items:stretch}
+}
 </style>
 </head>
 <body>
 
-<header id="header">
-  <nav class="container">
-    <a href="#" class="logo"><span class="logo-mark"></span>Onis Maldonado</a>
-    <div class="nav-links" id="navLinks">
-      <a href="#services">Services</a>
-      <a href="#work">Our Work</a>
-      <a href="#process">Process</a>
-      <a href="#reviews">Reviews</a>
-      <a href="#contact">Contact</a>
+<nav class="nav">
+  <a href="#" class="logo"><i></i>Onis Maldonado</a>
+  <div class="links" id="links">
+    <a href="#services">Services</a>
+    <a href="#work">Work</a>
+    <a href="#process">Process</a>
+    <a href="#viz">Colors</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="right">
+    <a href="index-es.html" class="lang">ES</a>
+    <a href="#contact" class="btn btn-lime">Free estimate</a>
+    <button class="burger" id="burger" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-left rv">
+        <div class="pill"><b>Available</b>Booking new projects this month</div>
+        <h1>Fresh walls.<br><span class="grad">Zero hassle.</span></h1>
+        <p class="lead">Professional interior &amp; exterior painting with flawless finishes, premium materials and a spotless cleanup. You pick the color — I handle everything else.</p>
+        <div class="ctas">
+          <a href="#contact" class="btn btn-lime">Get a free quote <span class="arr">→</span></a>
+          <a href="#work" class="btn btn-line">See the work</a>
+        </div>
+      </div>
+      <div class="hero-card rv">
+        <img src="img/pintor.jpg" alt="Onis Maldonado, professional painter, holding a roller">
+        <div class="rating glass"><span class="st">★★★★★</span><strong>5.0</strong></div>
+        <div class="hc-bottom">
+          <div class="glass"><small>Your painter</small><strong>Onis Maldonado</strong></div>
+          <div class="glass"><small>Guaranteed</small><strong>Free touch-ups</strong></div>
+        </div>
+      </div>
     </div>
-    <a href="index-es.html" class="lang" title="Español">ES</a>
-    <a href="#contact" class="btn btn-primary nav-cta">Free estimate</a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
-  </nav>
+    <div class="stats">
+      <div class="stat rv"><strong><b class="count" data-to="10">0</b><span>+</span></strong><small>years of experience</small></div>
+      <div class="stat rv"><strong><b class="count" data-to="350">0</b><span>+</span></strong><small>homes painted</small></div>
+      <div class="stat rv"><strong><b class="count" data-to="100">0</b><span>%</span></strong><small>happy clients</small></div>
+    </div>
+  </div>
+  <div class="marquee"><div class="track"><span>Interior painting</span><span>Exterior painting</span><span>Drywall repair</span><span>Cabinets &amp; trim</span><span>Doors &amp; fences</span><span>Color consulting</span><span>Interior painting</span><span>Exterior painting</span><span>Drywall repair</span><span>Cabinets &amp; trim</span><span>Doors &amp; fences</span><span>Color consulting</span></div></div>
 </header>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="container hero-grid">
-    <div class="reveal">
-      <div class="tag"><span></span> Onis Maldonado · Professional painter</div>
-      <h1>Give your home a <em>fresh coat</em> of life.</h1>
-      <p class="lead">Residential painting with flawless finishes, quality materials and a clean job from start to finish. You pick the color, I take care of the rest.</p>
-      <div class="hero-ctas">
-        <a href="#contact" class="btn btn-primary">Get your free quote →</a>
-        <a href="#work" class="btn btn-ghost">See our work</a>
-      </div>
-      <div class="hero-stats">
-        <div><strong>10+</strong><small>years of experience</small></div>
-        <div><strong>350+</strong><small>homes painted</small></div>
-        <div><strong>100%</strong><small>happy clients</small></div>
-      </div>
-    </div>
-    <div class="hero-img reveal">
-      <img src="img/pintor.jpg" alt="Onis Maldonado, professional painter, holding a roller in a freshly painted room">
-      <div class="float-card fc-1"><div class="ico">🛡️</div><div><b>Guaranteed work</b><small>Free touch-ups</small></div></div>
-      <div class="float-card fc-2"><div class="ico">⭐</div><div><b>5.0</b><small>Client rating</small></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- SERVICES -->
 <section id="services">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Services</span>
-      <h2>Everything your home needs</h2>
-      <p>From a single room to the entire exterior, with professional surface prep.</p>
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="eyebrow">Services</span><h2>Everything your walls need.</h2></div>
+      <p>From a single accent wall to a full exterior — with pro-level prep on every surface.</p>
     </div>
-    <div class="services-grid">
-      <div class="service reveal"><div class="ico">🏠</div><h3>Interior painting</h3><p>Living rooms, bedrooms, kitchens and bathrooms with even coverage and crisp edges.</p></div>
-      <div class="service reveal"><div class="ico">🌤️</div><h3>Exterior painting</h3><p>Siding and walls with sun- and rain-resistant paints that last for years.</p></div>
-      <div class="service reveal"><div class="ico">🧱</div><h3>Wall repair</h3><p>Crack and water-damage repair plus skim coating for a smooth, ready surface.</p></div>
-      <div class="service reveal"><div class="ico">🚪</div><h3>Doors, fences &amp; wood</h3><p>Stain, enamel and rust-proofing for doors, windows, gates and trim.</p></div>
+    <div class="bento">
+      <div class="tile t-big rv"><div class="blob"></div><div class="ico">⌂</div><div><span class="num">01</span><h3>Interior painting</h3><p>Living rooms, bedrooms, kitchens and baths with even coverage and razor-sharp edges.</p></div></div>
+      <div class="tile t-img rv"><img src="img/antes-despues.jpg" alt=""></div>
+      <div class="tile t-lime rv"><div class="ico">☀</div><div><span class="num">02</span><h3>Exterior painting</h3><p>Weather-proof paints that stand up to sun and rain for years.</p></div></div>
+      <div class="tile rv"><div class="ico">◫</div><div><span class="num">03</span><h3>Wall repair</h3><p>Cracks, water damage and skim coating for a smooth finish.</p></div></div>
+      <div class="tile rv"><div class="ico">▤</div><div><span class="num">04</span><h3>Doors, fences &amp; wood</h3><p>Stain, enamel and rust-proofing for doors, gates and trim.</p></div></div>
     </div>
   </div>
 </section>
 
-<!-- BEFORE / AFTER -->
-<section id="work" class="transform">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Before &amp; after</span>
-      <h2>See the difference</h2>
-      <p>Worn-out walls transformed into fresh, clean, light-filled spaces.</p>
+<section id="work" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="eyebrow">Before &amp; after</span><h2>The difference is obvious.</h2></div>
+      <p>Tired, worn-out rooms turned into bright, clean spaces you will actually want to be in.</p>
     </div>
-    <div class="ba-wrap reveal">
+    <div class="ba rv">
       <img src="img/antes-despues.jpg" alt="Room before and after painting">
-      <span class="ba-label before">Before</span>
-      <span class="ba-label after">After</span>
+      <span class="tag l">Before</span><span class="tag r">After</span>
     </div>
-    <div class="ba-points">
-      <div class="reveal"><b>Preparation</b><p>Sanding, cleaning and patching before any coat goes on.</p></div>
-      <div class="reveal"><b>Protection</b><p>Floors and furniture are covered — I leave your home as clean as I found it.</p></div>
-      <div class="reveal"><b>Fine finish</b><p>Two full coats plus hand-cut detail on trim and moldings.</p></div>
+    <div class="ba-row">
+      <div class="rv"><b>Prep first</b><p>Sanding, cleaning and patching before a single coat goes on.</p></div>
+      <div class="rv"><b>Protected home</b><p>Floors and furniture covered — your home stays as clean as I found it.</p></div>
+      <div class="rv"><b>Fine finish</b><p>Two full coats plus hand-cut detail on trim and moldings.</p></div>
     </div>
   </div>
 </section>
 
-<!-- PROCESS -->
-<section id="process">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">How I work</span>
-      <h2>Simple, clear, no surprises</h2>
-    </div>
+<section id="process" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv"><div><span class="eyebrow">How it works</span><h2>Four steps. No surprises.</h2></div></div>
     <div class="steps">
-      <div class="step reveal"><h3>Visit &amp; measure</h3><p>I walk the space, listen to what you want and take measurements.</p></div>
-      <div class="step reveal"><h3>Estimate</h3><p>You get a detailed quote with no hidden costs.</p></div>
-      <div class="step reveal"><h3>Painting</h3><p>On-time, tidy work with top-quality materials.</p></div>
-      <div class="step reveal"><h3>Walkthrough</h3><p>We review every detail together and I leave everything spotless.</p></div>
+      <div class="step rv"><div class="n">01</div><h3>Visit</h3><p>I walk the space, hear what you want and take measurements.</p></div>
+      <div class="step rv"><div class="n">02</div><h3>Quote</h3><p>A clear, detailed estimate with no hidden costs.</p></div>
+      <div class="step rv"><div class="n">03</div><h3>Paint</h3><p>On time, tidy and with top-quality materials.</p></div>
+      <div class="step rv"><div class="n">04</div><h3>Walkthrough</h3><p>We check every detail together and I leave it spotless.</p></div>
     </div>
   </div>
 </section>
 
-<!-- PALETTE -->
-<section style="padding-top:0">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Inspiration</span>
-      <h2>Trending colors</h2>
-      <p>Not sure which to pick? I offer free color consultations to find the perfect shade.</p>
-    </div>
-    <div class="palette reveal">
-      <div class="swatch" style="background:#9caf88"><span>Sage green</span></div>
-      <div class="swatch" style="background:#e9e4d8"><span>Linen</span></div>
-      <div class="swatch" style="background:#c98b6b"><span>Terracotta</span></div>
-      <div class="swatch" style="background:#5b7083"><span>Slate blue</span></div>
-      <div class="swatch" style="background:#f3efe6"><span>Off-white</span></div>
-      <div class="swatch" style="background:#d9b26f"><span>Ochre</span></div>
+<section id="viz" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv"><div><span class="eyebrow">Color studio</span><h2>See it before I paint it.</h2></div><p>Preview trending colors in a real room. Color consulting is always free.</p></div>
+    <div class="viz">
+      <div class="room rv">
+        <svg viewBox="0 0 800 560" preserveAspectRatio="xMidYMid slice">
+          <rect class="wall" id="wallBack" x="0" y="0" width="800" height="420" fill="#9caf88"/>
+          <polygon class="wall" id="wallSide" points="0,0 120,40 120,400 0,460" fill="#9caf88" style="filter:brightness(.82)"/>
+          <polygon class="wall" id="wallSide2" points="800,0 680,40 680,400 800,460" fill="#9caf88" style="filter:brightness(.88)"/>
+          <rect x="120" y="0" width="560" height="40" fill="#fff" opacity=".9"/>
+          <polygon points="0,460 120,400 680,400 800,460 800,560 0,560" fill="#c58a4e"/>
+          <g stroke="#a86f38" stroke-width="2" opacity=".5"><line x1="0" y1="490" x2="800" y2="490"/><line x1="0" y1="525" x2="800" y2="525"/><line x1="60" y1="430" x2="740" y2="430"/></g>
+          <rect x="120" y="392" width="560" height="10" fill="#fff"/>
+          <rect x="430" y="110" width="170" height="200" rx="4" fill="#fff"/><rect x="440" y="120" width="150" height="180" fill="#cfe6f5"/>
+          <rect x="440" y="230" width="150" height="70" fill="#a9cf8a"/><line x1="515" y1="120" x2="515" y2="300" stroke="#fff" stroke-width="6"/><line x1="440" y1="210" x2="590" y2="210" stroke="#fff" stroke-width="6"/>
+          <rect x="200" y="130" width="150" height="110" rx="3" fill="#f4efe4" stroke="#2b2b2b" stroke-width="6"/><circle cx="250" cy="175" r="22" fill="#e9b44c"/><path d="M206 234 L260 190 L300 220 L344 180 L344 234Z" fill="#6f8f62"/>
+          <rect x="170" y="300" width="260" height="70" rx="22" fill="#2f3a45"/><rect x="160" y="275" width="280" height="45" rx="20" fill="#3a4754"/><rect x="185" y="368" width="12" height="30" fill="#222"/><rect x="403" y="368" width="12" height="30" fill="#222"/>
+          <rect x="200" y="285" width="60" height="38" rx="10" fill="#e9b44c"/><rect x="340" y="285" width="60" height="38" rx="10" fill="#c8f169"/>
+          <path d="M630 400 L640 330 L670 330 L680 400Z" fill="#c98b6b"/><path d="M655 330 C620 280 630 250 655 240 C680 250 690 280 655 330Z" fill="#5f7d54"/><path d="M655 330 C690 300 710 290 715 265 C690 262 665 290 655 330Z" fill="#7d9a6f"/>
+        </svg>
+        <div class="room-label glass"><small>Now showing</small><strong id="cname">Sage</strong></div>
+      </div>
+      <div class="picker rv">
+        <div><h3>Try a color on the walls</h3><p>Tap a swatch or pick any custom color to preview it in the room.</p></div>
+        <div class="sw" id="sw">
+          <button class="on" style="background:#9caf88" data-c="#9caf88" data-n="Sage" aria-label="Sage"></button>
+          <button style="background:#e9e4d8" data-c="#e9e4d8" data-n="Linen" aria-label="Linen"></button>
+          <button style="background:#c98b6b" data-c="#c98b6b" data-n="Terracotta" aria-label="Terracotta"></button>
+          <button style="background:#7d93a6" data-c="#7d93a6" data-n="Slate blue" aria-label="Slate blue"></button>
+          <button style="background:#f3efe6" data-c="#f3efe6" data-n="Off-white" aria-label="Off-white"></button>
+          <button style="background:#d9b26f" data-c="#d9b26f" data-n="Ochre" aria-label="Ochre"></button>
+          <button style="background:#2f4a3a" data-c="#2f4a3a" data-n="Forest" aria-label="Forest"></button>
+          <button style="background:#e7c4bb" data-c="#e7c4bb" data-n="Blush" aria-label="Blush"></button>
+        </div>
+        <label class="custom"><input type="color" id="pick" value="#9caf88"> Pick a custom color</label>
+        <div class="cur"><div><small>Selected color</small><strong id="cname2">Sage</strong></div><div class="dot" id="cdot" style="background:#9caf88"></div></div>
+        <a href="#contact" class="btn btn-lime" id="useColor" style="justify-content:center">I want this color <span class="arr">→</span></a>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- TESTIMONIALS -->
 <section id="reviews" style="padding-top:0">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Reviews</span>
-      <h2>What my clients say</h2>
-    </div>
-    <div class="testis">
-      <div class="testi reveal"><div class="stars">★★★★★</div><p>“[Add a real client review here.]”</p><div class="who"><div class="avatar">A</div><div>Client name<small>Interior painting</small></div></div></div>
-      <div class="testi reveal"><div class="stars">★★★★★</div><p>“[Add a real client review here.]”</p><div class="who"><div class="avatar">B</div><div>Client name<small>Full exterior</small></div></div></div>
-      <div class="testi reveal"><div class="stars">★★★★★</div><p>“[Add a real client review here.]”</p><div class="who"><div class="avatar">C</div><div>Client name<small>Repair &amp; paint</small></div></div></div>
+  <div class="wrap">
+    <div class="head rv"><div><span class="eyebrow">Reviews</span><h2>What clients say.</h2></div></div>
+    <div class="reviews">
+      <div class="rev rv"><div><div class="st">★★★★★</div><p>“[Add a real client review here.]”</p></div><div class="who"><div class="av">A</div><div>Client name<small>Interior painting</small></div></div></div>
+      <div class="rev rv"><div><div class="st">★★★★★</div><p>“[Add a real client review here.]”</p></div><div class="who"><div class="av">B</div><div>Client name<small>Exterior painting</small></div></div></div>
+      <div class="rev rv"><div><div class="st">★★★★★</div><p>“[Add a real client review here.]”</p></div><div class="who"><div class="av">C</div><div>Client name<small>Wall repair</small></div></div></div>
     </div>
   </div>
 </section>
 
-<!-- CONTACT -->
 <section id="contact" style="padding-top:0">
-  <div class="container">
-    <div class="contact-box reveal">
-      <div class="contact-info">
-        <h2>Ready to refresh your home?</h2>
-        <p>Tell me what you need and I will send you a free estimate within 24 hours.</p>
-        <ul>
-          <li><span>📞</span> <a href="https://wa.me/13852301570?text=Hi%2C%20I%27d%20like%20a%20quote%20to%20paint%20my%20home." target="_blank" rel="noopener">+1 (385) 230-1570 · WhatsApp</a></li>
-          <li><span>✉️</span> hello@youremail.com</li>
-          <li><span>📍</span> [Your city] &amp; surrounding areas</li>
-          <li><span>🕗</span> Mon – Sat · 7 AM – 5 PM</li>
+  <div class="wrap">
+    <div class="contact rv">
+      <div>
+        <span class="eyebrow">Free estimate</span>
+        <h2>Ready for a fresh look?</h2>
+        <p class="sub">Tell me about your project and get a free quote within 24 hours — straight to WhatsApp.</p>
+        <ul class="info">
+          <li><span>✆</span><a href="https://wa.me/13852301570?text=Hi%20Onis%2C%20I%27d%20like%20a%20quote%20to%20paint%20my%20home." target="_blank" rel="noopener">+1 (385) 230-1570 · WhatsApp</a></li>
+          <li><span>✉</span>hello@youremail.com</li>
+          <li><span>⌖</span>[Your city] &amp; surrounding areas</li>
+          <li><span>◷</span>Mon – Sat · 7 AM – 5 PM</li>
         </ul>
       </div>
-      <form id="contactForm">
+      <form id="form">
         <div class="row">
-          <div><label for="nombre">Name</label><input id="nombre" required placeholder="Your name"></div>
-          <div><label for="tel">Phone</label><input id="tel" type="tel" required placeholder="0000-0000"></div>
+          <div><label for="n">Name</label><input id="n" required placeholder="Your name"></div>
+          <div><label for="t">Phone</label><input id="t" type="tel" required placeholder="Your number"></div>
         </div>
-        <div><label for="servicio">Service</label>
-          <select id="servicio">
-            <option>Interior painting</option>
-            <option>Exterior painting</option>
-            <option>Wall repair</option>
-            <option>Doors, fences &amp; wood</option>
-            <option>Other</option>
-          </select>
+        <div><label>Service</label>
+          <div class="chips" id="chips"><button type="button" class="on">Interior painting</button><button type="button">Exterior painting</button><button type="button">Wall repair</button><button type="button">Doors, fences &amp; wood</button></div>
         </div>
-        <div><label for="msg">Tell me about your project</label><textarea id="msg" placeholder="E.g. 3 bedrooms and living room, approx. 900 sq ft"></textarea></div>
-        <button class="btn btn-primary" type="submit">Send via WhatsApp →</button>
-        <p class="form-msg" id="formMsg">Thank you! Opening WhatsApp…</p>
+        <div><div class="range-top"><label for="rooms">Rooms / areas</label><output id="roomsOut">3</output></div><input type="range" id="rooms" min="1" max="12" value="3"></div>
+        <div><label>Color you like</label><div class="cur" style="background:#f7f8f4;border-color:#e2e5de"><div><strong id="fcolor" style="font-size:1rem">Sage</strong></div><div class="dot" id="fdot" style="background:#9caf88;border-color:#e2e5de"></div></div></div>
+        <div><label for="m">Your project</label><textarea id="m" placeholder="E.g. 3 bedrooms and living room, approx. 900 sq ft"></textarea></div>
+        <button class="btn" type="submit">Send via WhatsApp →</button>
+        <p class="msg" id="ok">Thanks! Opening WhatsApp…</p>
       </form>
     </div>
   </div>
 </section>
 
 <footer>
-  <div class="container">
-    <a href="#" class="logo"><span class="logo-mark"></span>Onis Maldonado</a>
-    <p>© <span id="year"></span> Onis Maldonado Painting. All rights reserved.</p>
+  <div class="wrap">
+    <a href="#" class="logo"><i></i>Onis Maldonado</a>
+    <p>© <span id="y"></span> Onis Maldonado Painting. All rights reserved.</p>
   </div>
+  <div class="big-name">ONIS MALDONADO</div>
 </footer>
 
-<a class="wa" id="waBtn" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+<a class="wa" href="https://wa.me/13852301570?text=Hi%20Onis%2C%20I%27d%20like%20a%20quote%20to%20paint%20my%20home." target="_blank" rel="noopener" aria-label="WhatsApp">
   <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg>
 </a>
 
 <script>
-  // WhatsApp number (country code + number, no + or spaces)
-  const WHATSAPP = "13852301570";
-
-  document.getElementById('year').textContent = new Date().getFullYear();
-  document.getElementById('waBtn').href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Hi, I would like a quote to paint my home.')}`;
-
-  const header = document.getElementById('header');
-  window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 20));
-
-  const links = document.getElementById('navLinks');
-  document.getElementById('menuToggle').onclick = () => links.classList.toggle('open');
-  links.querySelectorAll('a').forEach(a => a.onclick = () => links.classList.remove('open'));
-
-  const io = new IntersectionObserver(entries => entries.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
-  }), { threshold: .12 });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-  document.getElementById('contactForm').addEventListener('submit', e => {
-    e.preventDefault();
-    const n = nombre.value, t = tel.value, s = servicio.value, m = msg.value;
-    const text = `Hi, I'm ${n} (${t}). I'm interested in: ${s}.\n${m}`;
-    formMsg.style.display = 'block';
-    window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`, '_blank');
+const WHATSAPP = "13852301570";
+document.getElementById('y').textContent = new Date().getFullYear();
+const links = document.getElementById('links');
+document.getElementById('burger').onclick = () => links.classList.toggle('open');
+links.querySelectorAll('a').forEach(a => a.onclick = () => links.classList.remove('open'));
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i) => { el.style.transitionDelay = (i%4)*80 + 'ms'; io.observe(el); });
+// split hero words
+(function(){
+  const h = document.querySelector('.hero h1'); let i = 0;
+  const wrap = n => n.textContent.split(' ').filter(Boolean).map(w => `<span class="word" style="animation-delay:${(i++)*90+100}ms">${w}</span>`).join(' ');
+  const g = h.querySelector('.grad'); const first = h.childNodes[0];
+  const a = document.createElement('span'); a.innerHTML = wrap(first); h.replaceChild(a, first);
+  g.innerHTML = wrap(g).replace(/class="word"/g,'class="word grad"'); g.classList.remove('grad');
+})();
+// progress bar
+const prog = document.createElement('div'); prog.className='progress'; document.body.appendChild(prog);
+addEventListener('scroll', () => prog.style.width = (scrollY/(document.documentElement.scrollHeight-innerHeight))*100 + '%', {passive:true});
+// spotlight
+document.querySelectorAll('.tile,.rev,.stat').forEach(el => el.addEventListener('mousemove', e => {
+  const r = el.getBoundingClientRect(); el.style.setProperty('--mx', e.clientX-r.left+'px'); el.style.setProperty('--my', e.clientY-r.top+'px');
+}));
+// tilt
+const card = document.querySelector('.hero-card');
+if (matchMedia('(hover:hover)').matches) {
+  card.addEventListener('mousemove', e => { const r = card.getBoundingClientRect(); const x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5; card.style.transform=`perspective(900px) rotateY(${x*8}deg) rotateX(${-y*8}deg)`; });
+  card.addEventListener('mouseleave', () => card.style.transform='');
+  document.querySelectorAll('.btn').forEach(b => {
+    b.addEventListener('mousemove', e => { const r=b.getBoundingClientRect(); b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.2}px,${(e.clientY-r.top-r.height/2)*.3}px)`; });
+    b.addEventListener('mouseleave', () => b.style.transform='');
   });
+}
+// count up
+const cio = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return; const el=e.target, to=+el.dataset.to, t0=performance.now();
+  const step = t => { const p=Math.min((t-t0)/1600,1); el.textContent=Math.round(to*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(step); };
+  requestAnimationFrame(step); cio.unobserve(el);
+}), {threshold:.6});
+document.querySelectorAll('.count').forEach(c => cio.observe(c));
+// color visualizer
+let chosen = {c:'#9caf88', n:document.getElementById('cname').textContent};
+function setColor(c, n){
+  chosen = {c, n};
+  document.querySelectorAll('.room .wall').forEach(w => w.setAttribute('fill', c));
+  ['cname','cname2','fcolor'].forEach(id => document.getElementById(id).textContent = n);
+  document.getElementById('cdot').style.background = c; document.getElementById('fdot').style.background = c;
+}
+document.querySelectorAll('#sw button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('#sw button').forEach(x => x.classList.remove('on')); b.classList.add('on');
+  document.getElementById('pick').value = b.dataset.c; setColor(b.dataset.c, b.dataset.n);
+});
+document.getElementById('pick').oninput = e => {
+  document.querySelectorAll('#sw button').forEach(x => x.classList.remove('on')); setColor(e.target.value, e.target.value.toUpperCase());
+};
+// chips + range
+document.querySelectorAll('#chips button').forEach(b => b.onclick = () => b.classList.toggle('on'));
+const rng = document.getElementById('rooms'), out = document.getElementById('roomsOut');
+const upd = () => { out.textContent = rng.value == 12 ? '12+' : rng.value; rng.style.setProperty('--p', ((rng.value-1)/11*100)+'%'); };
+rng.oninput = upd; upd();
+
+document.getElementById('form').addEventListener('submit', e => {
+  e.preventDefault();
+  const text = `Hi Onis, I'm ${document.getElementById('n').value} (${document.getElementById('t').value}).\nServices: ${[...document.querySelectorAll('#chips .on')].map(b=>b.textContent).join(', ')||'-'}\nRooms: ${out.textContent}\nColor I like: ${chosen.n} (${chosen.c})\n${document.getElementById('m').value}`;
+  document.getElementById('ok').style.display = 'block';
+  window.open('https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(text), '_blank');
+});
 </script>
 </body>
 </html>
