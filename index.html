@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Onis Maldonado Painting | Professional House Painting</title>
+<meta name="description" content="Professional interior and exterior house painting. Free estimates, clean finishes and guaranteed work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sage:#7d9a6f;
+    --sage-dark:#4f6a45;
+    --sage-light:#e8efe3;
+    --ink:#1f2620;
+    --muted:#5c665d;
+    --cream:#faf8f3;
+    --navy:#1f2a44;
+    --accent:#e9b44c;
+    --radius:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+  h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15;letter-spacing:-.01em}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .container{width:min(1180px,92%);margin-inline:auto}
+
+  /* NAV */
+  header{position:fixed;inset:0 0 auto;z-index:50;transition:.3s}
+  header.scrolled{background:rgba(250,248,243,.92);backdrop-filter:blur(10px);box-shadow:0 2px 20px rgba(0,0,0,.06)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .logo{margin-right:40px;display:flex;align-items:center;gap:10px;font-family:'Fraunces',serif;font-weight:700;font-size:1.35rem}
+  .logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--sage),var(--sage-dark));position:relative}
+  .logo-mark::after{content:"";position:absolute;left:8px;right:8px;bottom:7px;height:6px;border-radius:3px;background:var(--accent)}
+  .nav-links{display:flex;gap:32px;font-weight:500;font-size:.95rem}
+  .nav-links a{opacity:.8;transition:.2s}
+  .nav-links a:hover{opacity:1;color:var(--sage-dark)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:600;font-size:.95rem;transition:.25s;cursor:pointer;border:none;font-family:inherit}
+  .btn-primary{background:var(--sage-dark);color:#fff}
+  .btn-primary:hover{background:var(--ink);transform:translateY(-2px)}
+  .btn-ghost{border:1.5px solid var(--ink);color:var(--ink)}
+  .btn-ghost:hover{background:var(--ink);color:#fff}
+  .lang{font-weight:600;font-size:.85rem;border:1.5px solid #d5dad1;border-radius:999px;padding:6px 12px;margin-left:auto;margin-right:14px}
+  .lang:hover{border-color:var(--sage-dark);color:var(--sage-dark)}
+  .menu-toggle{display:none;background:none;border:none;font-size:1.6rem;cursor:pointer}
+
+  /* HERO */
+  .hero{padding:140px 0 90px;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;background:var(--sage-light);top:-160px;right:-180px;z-index:-1}
+  .hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center}
+  .tag{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #e3e6df;padding:7px 14px;border-radius:999px;font-size:.85rem;font-weight:500;color:var(--sage-dark);margin-bottom:22px}
+  .tag span{width:8px;height:8px;border-radius:50%;background:var(--sage)}
+  .hero h1{font-size:clamp(2.6rem,5.5vw,4.4rem);margin-bottom:22px}
+  .hero h1 em{font-style:italic;color:var(--sage-dark);position:relative}
+  .hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:12px;background:var(--accent);opacity:.35;z-index:-1;border-radius:4px}
+  .hero p.lead{font-size:1.15rem;color:var(--muted);max-width:520px;margin-bottom:34px}
+  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-stats{display:flex;gap:40px;margin-top:48px}
+  .hero-stats strong{display:block;font-family:'Fraunces',serif;font-size:2rem}
+  .hero-stats small{color:var(--muted);font-size:.88rem}
+  .hero-img{position:relative}
+  .hero-img img{border-radius:28px;aspect-ratio:4/5;object-fit:cover;object-position:45% center;box-shadow:0 30px 60px rgba(31,38,32,.18)}
+  .float-card{position:absolute;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 14px 34px rgba(0,0,0,.12);display:flex;align-items:center;gap:12px;font-size:.9rem}
+  .float-card .ico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem}
+  .fc-1{left:-34px;bottom:60px}
+  .fc-1 .ico{background:var(--sage-light)}
+  .fc-2{right:-20px;top:40px}
+  .fc-2 .ico{background:#fdf1d8}
+  .float-card b{display:block}
+
+  /* SECTIONS */
+  section{padding:100px 0}
+  .section-head{text-align:center;max-width:640px;margin:0 auto 60px}
+  .eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;font-weight:600;color:var(--sage-dark);margin-bottom:12px;display:block}
+  .section-head h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:14px}
+  .section-head p{color:var(--muted)}
+
+  /* SERVICES */
+  .services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+  .service{background:#fff;border-radius:var(--radius);padding:34px 28px;border:1px solid #ecede8;transition:.3s}
+  .service:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(31,38,32,.08);border-color:transparent}
+  .service .ico{width:56px;height:56px;border-radius:16px;background:var(--sage-light);display:grid;place-items:center;font-size:1.6rem;margin-bottom:22px}
+  .service h3{font-size:1.35rem;margin-bottom:10px}
+  .service p{color:var(--muted);font-size:.95rem}
+
+  /* BEFORE / AFTER */
+  .transform{background:var(--ink);color:#fff;border-radius:36px;margin:0 2%;}
+  .transform .section-head p{color:#b9c2b7}
+  .transform .eyebrow{color:var(--accent)}
+  .ba-wrap{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+  .ba-wrap img{width:100%}
+  .ba-label{position:absolute;top:20px;padding:8px 16px;border-radius:999px;font-weight:600;font-size:.85rem;backdrop-filter:blur(8px)}
+  .ba-label.before{left:20px;background:rgba(0,0,0,.5)}
+  .ba-label.after{right:20px;background:rgba(79,106,69,.85)}
+  .ba-points{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+  .ba-points div{border-top:1px solid #3a463b;padding-top:18px}
+  .ba-points b{display:block;font-family:'Fraunces',serif;font-size:1.2rem;margin-bottom:6px}
+  .ba-points p{color:#b9c2b7;font-size:.93rem}
+
+  /* PROCESS */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:s}
+  .step{position:relative;padding-top:20px}
+  .step::before{counter-increment:s;content:"0" counter(s);font-family:'Fraunces',serif;font-size:3.2rem;color:var(--sage);opacity:.35;display:block;line-height:1;margin-bottom:12px}
+  .step h3{font-size:1.2rem;margin-bottom:8px}
+  .step p{color:var(--muted);font-size:.94rem}
+
+  /* COLORS */
+  .palette{display:flex;border-radius:var(--radius);overflow:hidden;height:150px;box-shadow:0 18px 40px rgba(0,0,0,.08)}
+  .swatch{flex:1;display:flex;align-items:flex-end;padding:14px;font-size:.8rem;font-weight:600;transition:flex .4s;cursor:default}
+  .swatch:hover{flex:2.2}
+  .swatch span{background:rgba(255,255,255,.85);padding:4px 10px;border-radius:999px}
+
+  /* TESTIMONIALS */
+  .testis{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .testi{background:#fff;border-radius:var(--radius);padding:30px;border:1px solid #ecede8}
+  .stars{color:var(--accent);letter-spacing:2px;margin-bottom:14px}
+  .testi p{font-size:1rem;margin-bottom:20px}
+  .who{display:flex;align-items:center;gap:12px;font-size:.9rem}
+  .avatar{width:42px;height:42px;border-radius:50%;background:var(--sage-light);display:grid;place-items:center;font-weight:600;color:var(--sage-dark)}
+  .who small{color:var(--muted);display:block}
+
+  /* CONTACT */
+  .contact-box{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#fff;border-radius:32px;overflow:hidden;box-shadow:0 30px 60px rgba(31,38,32,.08)}
+  .contact-info{background:linear-gradient(150deg,var(--sage),var(--sage-dark));color:#fff;padding:56px 48px}
+  .contact-info h2{font-size:2.4rem;margin-bottom:16px}
+  .contact-info p{opacity:.9;margin-bottom:32px}
+  .contact-info ul{list-style:none;display:grid;gap:16px}
+  .contact-info li{display:flex;gap:12px;align-items:center}
+  .contact-info li span{width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.15);display:grid;place-items:center}
+  form{padding:56px 48px;display:grid;gap:16px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  label{font-size:.85rem;font-weight:500;display:block;margin-bottom:6px}
+  input,select,textarea{width:100%;padding:13px 16px;border:1.5px solid #e1e4dd;border-radius:12px;font:inherit;background:var(--cream);transition:.2s}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sage);background:#fff}
+  textarea{resize:vertical;min-height:110px}
+  .form-msg{font-size:.9rem;color:var(--sage-dark);font-weight:500;display:none}
+
+  footer{padding:40px 0;color:var(--muted);font-size:.9rem}
+  footer .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+
+  .wa{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 28px rgba(37,211,102,.45);z-index:60;transition:.25s}
+  .wa:hover{transform:scale(1.08)}
+
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.visible{opacity:1;transform:none}
+
+  @media (max-width:900px){
+    .nav-links,.nav-cta{display:none}
+    .lang{font-weight:600;font-size:.85rem;border:1.5px solid #d5dad1;border-radius:999px;padding:6px 12px;margin-left:auto;margin-right:14px}
+  .lang:hover{border-color:var(--sage-dark);color:var(--sage-dark)}
+  .menu-toggle{display:block}
+    .nav-links.open{display:flex;flex-direction:column;position:absolute;top:76px;left:0;right:0;background:var(--cream);padding:24px 4%;gap:18px;box-shadow:0 10px 20px rgba(0,0,0,.06)}
+    .hero-grid,.contact-box{grid-template-columns:1fr}
+    .hero-img{order:-1}
+    .fc-1{left:10px}.fc-2{right:10px}
+    .steps{grid-template-columns:1fr 1fr}
+    .testis,.ba-points{grid-template-columns:1fr}
+    .hero-stats{gap:24px}
+    section{padding:70px 0}
+    .contact-info,form{padding:40px 28px}
+    .row{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<header id="header">
+  <nav class="container">
+    <a href="#" class="logo"><span class="logo-mark"></span>Onis Maldonado</a>
+    <div class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#work">Our Work</a>
+      <a href="#process">Process</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="index-es.html" class="lang" title="Español">ES</a>
+    <a href="#contact" class="btn btn-primary nav-cta">Free estimate</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="reveal">
+      <div class="tag"><span></span> Onis Maldonado · Professional painter</div>
+      <h1>Give your home a <em>fresh coat</em> of life.</h1>
+      <p class="lead">Residential painting with flawless finishes, quality materials and a clean job from start to finish. You pick the color, I take care of the rest.</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-primary">Get your free quote →</a>
+        <a href="#work" class="btn btn-ghost">See our work</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>10+</strong><small>years of experience</small></div>
+        <div><strong>350+</strong><small>homes painted</small></div>
+        <div><strong>100%</strong><small>happy clients</small></div>
+      </div>
+    </div>
+    <div class="hero-img reveal">
+      <img src="img/pintor.jpg" alt="Onis Maldonado, professional painter, holding a roller in a freshly painted room">
+      <div class="float-card fc-1"><div class="ico">🛡️</div><div><b>Guaranteed work</b><small>Free touch-ups</small></div></div>
+      <div class="float-card fc-2"><div class="ico">⭐</div><div><b>5.0</b><small>Client rating</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Services</span>
+      <h2>Everything your home needs</h2>
+      <p>From a single room to the entire exterior, with professional surface prep.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service reveal"><div class="ico">🏠</div><h3>Interior painting</h3><p>Living rooms, bedrooms, kitchens and bathrooms with even coverage and crisp edges.</p></div>
+      <div class="service reveal"><div class="ico">🌤️</div><h3>Exterior painting</h3><p>Siding and walls with sun- and rain-resistant paints that last for years.</p></div>
+      <div class="service reveal"><div class="ico">🧱</div><h3>Wall repair</h3><p>Crack and water-damage repair plus skim coating for a smooth, ready surface.</p></div>
+      <div class="service reveal"><div class="ico">🚪</div><h3>Doors, fences &amp; wood</h3><p>Stain, enamel and rust-proofing for doors, windows, gates and trim.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE / AFTER -->
+<section id="work" class="transform">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Before &amp; after</span>
+      <h2>See the difference</h2>
+      <p>Worn-out walls transformed into fresh, clean, light-filled spaces.</p>
+    </div>
+    <div class="ba-wrap reveal">
+      <img src="img/antes-despues.jpg" alt="Room before and after painting">
+      <span class="ba-label before">Before</span>
+      <span class="ba-label after">After</span>
+    </div>
+    <div class="ba-points">
+      <div class="reveal"><b>Preparation</b><p>Sanding, cleaning and patching before any coat goes on.</p></div>
+      <div class="reveal"><b>Protection</b><p>Floors and furniture are covered — I leave your home as clean as I found it.</p></div>
+      <div class="reveal"><b>Fine finish</b><p>Two full coats plus hand-cut detail on trim and moldings.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">How I work</span>
+      <h2>Simple, clear, no surprises</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h3>Visit &amp; measure</h3><p>I walk the space, listen to what you want and take measurements.</p></div>
+      <div class="step reveal"><h3>Estimate</h3><p>You get a detailed quote with no hidden costs.</p></div>
+      <div class="step reveal"><h3>Painting</h3><p>On-time, tidy work with top-quality materials.</p></div>
+      <div class="step reveal"><h3>Walkthrough</h3><p>We review every detail together and I leave everything spotless.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PALETTE -->
+<section style="padding-top:0">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Inspiration</span>
+      <h2>Trending colors</h2>
+      <p>Not sure which to pick? I offer free color consultations to find the perfect shade.</p>
+    </div>
+    <div class="palette reveal">
+      <div class="swatch" style="background:#9caf88"><span>Sage green</span></div>
+      <div class="swatch" style="background:#e9e4d8"><span>Linen</span></div>
+      <div class="swatch" style="background:#c98b6b"><span>Terracotta</span></div>
+      <div class="swatch" style="background:#5b7083"><span>Slate blue</span></div>
+      <div class="swatch" style="background:#f3efe6"><span>Off-white</span></div>
+      <div class="swatch" style="background:#d9b26f"><span>Ochre</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="reviews" style="padding-top:0">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Reviews</span>
+      <h2>What my clients say</h2>
+    </div>
+    <div class="testis">
+      <div class="testi reveal"><div class="stars">★★★★★</div><p>“[Add a real client review here.]”</p><div class="who"><div class="avatar">A</div><div>Client name<small>Interior painting</small></div></div></div>
+      <div class="testi reveal"><div class="stars">★★★★★</div><p>“[Add a real client review here.]”</p><div class="who"><div class="avatar">B</div><div>Client name<small>Full exterior</small></div></div></div>
+      <div class="testi reveal"><div class="stars">★★★★★</div><p>“[Add a real client review here.]”</p><div class="who"><div class="avatar">C</div><div>Client name<small>Repair &amp; paint</small></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="padding-top:0">
+  <div class="container">
+    <div class="contact-box reveal">
+      <div class="contact-info">
+        <h2>Ready to refresh your home?</h2>
+        <p>Tell me what you need and I will send you a free estimate within 24 hours.</p>
+        <ul>
+          <li><span>📞</span> <a href="https://wa.me/13852301570?text=Hi%2C%20I%27d%20like%20a%20quote%20to%20paint%20my%20home." target="_blank" rel="noopener">+1 (385) 230-1570 · WhatsApp</a></li>
+          <li><span>✉️</span> hello@youremail.com</li>
+          <li><span>📍</span> [Your city] &amp; surrounding areas</li>
+          <li><span>🕗</span> Mon – Sat · 7 AM – 5 PM</li>
+        </ul>
+      </div>
+      <form id="contactForm">
+        <div class="row">
+          <div><label for="nombre">Name</label><input id="nombre" required placeholder="Your name"></div>
+          <div><label for="tel">Phone</label><input id="tel" type="tel" required placeholder="0000-0000"></div>
+        </div>
+        <div><label for="servicio">Service</label>
+          <select id="servicio">
+            <option>Interior painting</option>
+            <option>Exterior painting</option>
+            <option>Wall repair</option>
+            <option>Doors, fences &amp; wood</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div><label for="msg">Tell me about your project</label><textarea id="msg" placeholder="E.g. 3 bedrooms and living room, approx. 900 sq ft"></textarea></div>
+        <button class="btn btn-primary" type="submit">Send via WhatsApp →</button>
+        <p class="form-msg" id="formMsg">Thank you! Opening WhatsApp…</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <a href="#" class="logo"><span class="logo-mark"></span>Onis Maldonado</a>
+    <p>© <span id="year"></span> Onis Maldonado Painting. All rights reserved.</p>
+  </div>
+</footer>
+
+<a class="wa" id="waBtn" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg>
+</a>
+
+<script>
+  // WhatsApp number (country code + number, no + or spaces)
+  const WHATSAPP = "13852301570";
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('waBtn').href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Hi, I would like a quote to paint my home.')}`;
+
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 20));
+
+  const links = document.getElementById('navLinks');
+  document.getElementById('menuToggle').onclick = () => links.classList.toggle('open');
+  links.querySelectorAll('a').forEach(a => a.onclick = () => links.classList.remove('open'));
+
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+  }), { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  document.getElementById('contactForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const n = nombre.value, t = tel.value, s = servicio.value, m = msg.value;
+    const text = `Hi, I'm ${n} (${t}). I'm interested in: ${s}.\n${m}`;
+    formMsg.style.display = 'block';
+    window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`, '_blank');
+  });
+</script>
+</body>
+</html>
